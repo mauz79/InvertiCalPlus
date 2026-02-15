@@ -1,0 +1,8 @@
+/bin/
+*.class
+*.jar
+.settings/
+.classpath
+.project
+.DS_Store
+invertical.properties
